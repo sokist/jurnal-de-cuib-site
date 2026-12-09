@@ -1,0 +1,14 @@
+:root{--crem:#F6ECE2;--blush:#F1DCCD;--lut:#B4634A;--salvie:#5F7F62;--maro:#3A2A24}
+*{box-sizing:border-box}
+body{margin:0;background:var(--crem);color:var(--maro);font:17px/1.65 Figtree,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 24px 64px}
+header{text-align:center;margin-bottom:32px}
+header img{width:200px;height:auto;border-radius:28px}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:44px;margin:8px 0 12px;color:var(--lut)}
+h2{font-size:30px;margin:40px 0 8px;color:var(--salvie)}
+.card{background:#fff8f1;border:1px solid var(--blush);border-radius:20px;padding:24px 28px;margin:24px 0}
+a{color:var(--lut)}
+.lang{font-size:14px;text-align:center}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--blush);font-size:14px;text-align:center}
+ul{padding-left:20px}
